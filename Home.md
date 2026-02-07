@@ -21,7 +21,7 @@ Decimation gives 40MHz / 238 / 14 = 12004.802 Hz, this is sound sampling frequen
 So if you want to change your ADC frequency, you will need to calculate similar values.
 For example, 62.5MHZ / 248 / 21 = 12000.768 Hz
 
-### CIC1:
+### CIC1
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/61573ba7-902a-4683-9d8c-fc195b70dbcf"/> 
     
 You will need to change "Fixed Or Initial Rate" to your value (like 248).  
@@ -29,7 +29,7 @@ After that you need to confirm that "Output Data Width" is set to 32bit - it can
   
 You can change "Input Sample Frequency" and "Clock frequency" here for better optimization, but it is not strictly necessary.
 
-### CIC2:
+### CIC2
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/da8a0010-1f97-4449-8073-c7f2408cbb3c" />  
   
 Same situation with the CIC2.  
