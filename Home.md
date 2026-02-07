@@ -23,4 +23,8 @@ After that you need to confirm that "Output Data Width" is set to 32bit - it can
 You can change "Input Sample Frequency" and "Clock frequency" here for better optimization, but it is not strictly necessary.
 
 ## CIC2:
-
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/da8a0010-1f97-4449-8073-c7f2408cbb3c" />  
+Same situation with the CIC2.  
+You will need to change "Fixed Or Initial Rate" to your value (like 21).  
+"Input Sample Frequency" here is calculated as (Fadc / CIC1_decimation * 2), but I'not sure that "2" is needed (and I'm too lazy to check it).
+Also, changing is value is not strictly necessary.
